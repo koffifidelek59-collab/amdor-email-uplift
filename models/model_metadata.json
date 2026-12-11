@@ -1,0 +1,19 @@
+{
+  "model": "two-model (T-learner) logistic regression, scikit-learn pipelines",
+  "outcome": "visit within two weeks",
+  "treatment": "any e-mail vs none",
+  "features": [
+    "recency",
+    "history",
+    "mens",
+    "womens",
+    "newbie",
+    "zip_code",
+    "channel"
+  ],
+  "trained_on": "all 64,000 customers of the Hillstrom 2008 experiment",
+  "budget_share": 0.3,
+  "send_cutoff_uplift": 0.07451688283188138,
+  "cost_per_email_usd": 0.1,
+  "random_state": 42
+}
