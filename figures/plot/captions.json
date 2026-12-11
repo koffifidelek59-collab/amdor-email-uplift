@@ -1,0 +1,86 @@
+[
+ {
+  "file": "fig00_customer_types.png",
+  "number": "0.1",
+  "title": "Four types of customers",
+  "caption": "Each customer could be observed in two situations: without the e-mail (columns) and with it (rows). Only the persuadables visit because of the e-mail; sure things visit anyway, lost causes never do, and sleeping dogs are put off by it. An uplift model tries to put the persuadables at the top of the list. Since one customer is never seen in both situations, the types can only be estimated for groups of similar customers."
+ },
+ {
+  "file": "fig01_balance.png",
+  "number": "1.1",
+  "title": "Balance of the two groups before the e-mail",
+  "caption": "Each bar is the standardised difference between e-mailed and control customers for one pre-e-mail feature. The shaded zone is the usual balance limit (|SMD| < 0.1). All 18 bars are tiny (largest 0.015): before the e-mail the two groups were alike, so later differences are caused by the e-mail."
+ },
+ {
+  "file": "fig02_ecdf.png",
+  "number": "1.2",
+  "title": "The whole distributions coincide",
+  "caption": "Share of customers at or below each value of past-year spend (left, logarithmic scale) and of months since the last purchase (right), for control and e-mailed customers. The two curves lie on top of each other everywhere: the largest gaps are 0.006 and 0.005 (Kolmogorov-Smirnov p = 0.78 and 0.80)."
+ },
+ {
+  "file": "fig03_rates.png",
+  "number": "2.1",
+  "title": "What the e-mail changed",
+  "caption": "Visit rate, purchase rate and spend per customer in the two weeks after the e-mail, by group, with 95 % intervals (development set, 44,800 customers). Both e-mails raise all three outcomes; the men's e-mail raises them most. Visits move from 10.6% to 16.7%."
+ },
+ {
+  "file": "fig04_segments.png",
+  "number": "2.2",
+  "title": "The effect of the e-mail by segment",
+  "caption": "Uplift of the visit rate (e-mailed minus control) in each level of six features, with 95 % intervals. Every segment gains, but only the purchase mix (crimson) moves the effect clearly: customers who bought both men's and women's items gain about twice as much as men's-only buyers. The other bars stay close to the average effect of 6.1 points."
+ },
+ {
+  "file": "fig05_email_mix.png",
+  "number": "2.3",
+  "title": "Which e-mail works on whom",
+  "caption": "Uplift of the visit rate of the men's e-mail (navy) and of the women's e-mail (crimson) against the control group, by what the customer bought last year, with 95 % intervals. The men's e-mail works on every group. The women's e-mail works on women's-only and mixed buyers but barely moves men's-only buyers (+1.3 points)."
+ },
+ {
+  "file": "fig06_predicted_uplift.png",
+  "number": "3.1",
+  "title": "Predicted uplift of the development customers",
+  "caption": "Number of customers by predicted uplift of the two-model approach. The three humps match the three purchase-mix groups of Day 2: the model has learnt that pattern by itself and spreads customers inside each group with the other features. Their mean (6.0 points) equals the observed average effect, and almost nobody gets a negative prediction."
+ },
+ {
+  "file": "fig07_deciles.png",
+  "number": "4.1",
+  "title": "Does the ranking find the persuadables?",
+  "caption": "(a) Real uplift of visits in each tenth of the hold-out, from the customers the model ranks highest (1) to the lowest (10), with 95 % intervals; the line is the average effect. The top tenth gains 11.4 points, almost twice the average. (b) Calibration: each point is a tenth, placed at its predicted and its real uplift; points near the diagonal mean the predicted sizes are right."
+ },
+ {
+  "file": "fig08_qini.png",
+  "number": "4.2",
+  "title": "The value of the ranking",
+  "caption": "(a) Qini curves: extra visits obtained by e-mailing a growing share of the hold-out in the order of the model (navy, with its 95 % bootstrap band), of the two-flag rule (teal) and at random (crimson line). At the 30 % budget the model collects 321 extra visits against 234 at random. (b) The same lists read as a rate: real uplift among the customers targeted so far. It is highest at the top of the list and falls to the average effect when everybody is e-mailed."
+ },
+ {
+  "file": "fig09_gain30.png",
+  "number": "4.3",
+  "title": "How sure is the gain of targeting?",
+  "caption": "The hold-out was resampled 1,000 times and the gain of the model's top 30 % over a random 30 % recomputed each time. The shaded zone holds the middle 95 % of the results (0.7 to 3.9 points); the crimson line is the observed gain (+2.3). Only 0.3% of the samples fall at or below zero: the gain is real, though its size is uncertain."
+ },
+ {
+  "file": "fig10_stability.png",
+  "number": "4.4",
+  "title": "The gain on twenty different hold-outs",
+  "caption": "Gain over a random 30 % list of the model (navy) and of the two-flag rule (teal) on twenty random splits of the customers, sorted by the model's gain. Every navy bar is above zero (mean +2.0 points, crimson line); the two methods take turns at the top, so neither is better than the other."
+ },
+ {
+  "file": "fig11_net_value.png",
+  "number": "4.5",
+  "title": "Net value of the campaign and the retailer's margin",
+  "caption": "Net value of 1,000 e-mails (extra margin earned minus USD 100 of e-mail cost) as a function of the gross margin on the extra spend, for a random list (a) and for the model's list (b), with 95 % bootstrap bands. Each line crosses zero at the break-even margin (18% and 20%). The bands are wide: spend rests on few buyers, so profitability is likely at usual retail margins but not proven."
+ },
+ {
+  "file": "fig12_learners_cv.png",
+  "number": "6.1",
+  "title": "Six models and a two-line rule, compared fairly",
+  "caption": "Normalised Qini AUC on the same five cross-validation folds of the development set (higher is better). Each box spans the middle three folds, the line inside is the median and the whiskers reach the best and worst folds. Logistic designs (navy) beat gradient boosting (crimson); the two-flag rule (teal), re-derived inside each training fold, does as well as the best model."
+ },
+ {
+  "file": "fig13_budget_curve.png",
+  "number": "9.1",
+  "title": "Choosing the budget",
+  "caption": "Extra visits per 1,000 customers of the base as the list grows, when customers are taken in the model's order (navy) or at random (crimson). The shaded area is what targeting adds. At the 30 % budget the model brings 17 extra visits per 1,000 customers against 12; the advantage fades as the list approaches the whole base."
+ }
+]
