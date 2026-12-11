@@ -1,0 +1,30 @@
+{
+"number": "3.1",
+"title": "The two-flag rule",
+"columns": [
+"purchase mix (in rule order)",
+"development uplift",
+"share of customers",
+"cumulative share"
+],
+"rows": [
+[
+"both",
+"+9.21%",
+"10.1%",
+"10.1%"
+],
+[
+"women's only",
+"+7.17%",
+"44.9%",
+"54.9%"
+],
+[
+"men's only",
+"+4.21%",
+"45.1%",
+"100.0%"
+]
+]
+}

@@ -1,0 +1,46 @@
+{
+"number": "2.10",
+"title": "What a 30 % campaign costs and returns (average effect)",
+"columns": [
+"quantity",
+"value"
+],
+"rows": [
+[
+"customers in the base",
+"64,000"
+],
+[
+"budget: customers on the list (30 %)",
+"19,200"
+],
+[
+"cost of the list (USD)",
+"1,920"
+],
+[
+"extra visits per 1,000 e-mails (random list)",
+"60.84"
+],
+[
+"extra spend per 1,000 e-mails (USD, revenue)",
+"617.03"
+],
+[
+"cost per extra visit (USD)",
+"1.64"
+],
+[
+"extra visits from a random 30 % list",
+"1,168"
+],
+[
+"extra spend from a random 30 % list (USD)",
+"11,847"
+],
+[
+"break-even gross margin on the extra spend",
+"16.2%"
+]
+]
+}

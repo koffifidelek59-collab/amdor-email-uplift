@@ -1,0 +1,36 @@
+{
+"number": "2.2",
+"title": "Outcomes by group, development set",
+"columns": [
+"group",
+"conversion",
+"spend",
+"visit"
+],
+"rows": [
+[
+"Any e-mail",
+"1.06%",
+"USD 1.21",
+"16.70%"
+],
+[
+"Control (no e-mail)",
+"0.52%",
+"USD 0.59",
+"10.62%"
+],
+[
+"Mens e-mail",
+"1.27%",
+"USD 1.36",
+"18.19%"
+],
+[
+"Womens e-mail",
+"0.86%",
+"USD 1.06",
+"15.23%"
+]
+]
+}

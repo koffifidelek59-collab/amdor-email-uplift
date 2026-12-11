@@ -1,0 +1,41 @@
+{
+"number": "1.5",
+"title": "Consistency checks",
+"columns": [
+"check",
+"share of rows that pass",
+"result"
+],
+"rows": [
+[
+"history_segment matches the history amount",
+"100.0%",
+"pass"
+],
+[
+"every customer bought men's or women's items",
+"100.0%",
+"pass"
+],
+[
+"a purchase implies a visit (conversion <= visit)",
+"100.0%",
+"pass"
+],
+[
+"spend > 0 exactly when a purchase is recorded",
+"100.0%",
+"pass"
+],
+[
+"recency between 1 and 12 months",
+"100.0%",
+"pass"
+],
+[
+"history at least 29.99 USD (no zero history)",
+"100.0%",
+"pass"
+]
+]
+}

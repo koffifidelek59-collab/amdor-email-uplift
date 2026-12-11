@@ -1,0 +1,30 @@
+{
+"number": "2.8",
+"title": "Joint tests: does the uplift vary at all?",
+"columns": [
+"joint test",
+"chi-square",
+"degrees of freedom",
+"p-value"
+],
+"rows": [
+[
+"all 9 interactions (Wald, HC2)",
+"30.5",
+"9",
+"3.6e-04"
+],
+[
+"the 7 interactions other than purchase mix (Wald, HC2)",
+"2.8",
+"7",
+"9.0e-01"
+],
+[
+"all 9 interactions (logistic likelihood ratio)",
+"36.1",
+"9",
+"3.8e-05"
+]
+]
+}

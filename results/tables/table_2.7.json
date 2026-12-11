@@ -1,0 +1,66 @@
+{
+"number": "2.7",
+"title": "E-mail x feature interactions (linear probability model, HC2 errors)",
+"columns": [
+"interaction",
+"change of uplift (pts)",
+"robust SE (pts)",
+"p-value"
+],
+"rows": [
+[
+"e-mail x purchase_mix = men's only",
+"-5.389",
+"1.469",
+"0.000"
+],
+[
+"e-mail x purchase_mix = women's only",
+"-2.357",
+"1.472",
+"0.109"
+],
+[
+"e-mail x channel = Phone",
+"1.215",
+"1.221",
+"0.320"
+],
+[
+"e-mail x channel = Web",
+"1.268",
+"1.241",
+"0.307"
+],
+[
+"e-mail x zip_code = Suburban",
+"0.424",
+"1.074",
+"0.693"
+],
+[
+"e-mail x zip_code = Urban",
+"0.713",
+"1.087",
+"0.512"
+],
+[
+"e-mail x newbie",
+"-0.343",
+"0.658",
+"0.602"
+],
+[
+"e-mail x recency",
+"-0.076",
+"0.096",
+"0.432"
+],
+[
+"e-mail x history_100",
+"-0.034",
+"0.166",
+"0.836"
+]
+]
+}

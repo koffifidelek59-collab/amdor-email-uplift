@@ -1,0 +1,26 @@
+{
+"number": "1.4",
+"title": "Customers in each arm of the experiment",
+"columns": [
+"arm",
+"customers",
+"share"
+],
+"rows": [
+[
+"Control",
+"21,306",
+"33.3%"
+],
+[
+"Mens",
+"21,307",
+"33.3%"
+],
+[
+"Womens",
+"21,387",
+"33.4%"
+]
+]
+}

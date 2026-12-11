@@ -1,0 +1,46 @@
+{
+"number": "4.4",
+"title": "The evaluation repeated on twenty random splits",
+"columns": [
+"over 20 splits (points)",
+"average effect",
+"model top 30 %",
+"rule top 30 %",
+"model gain",
+"rule gain"
+],
+"rows": [
+[
+"mean",
+"6.10",
+"8.14",
+"8.35",
+"2.04",
+"2.25"
+],
+[
+"std",
+"0.00",
+"0.62",
+"0.63",
+"0.62",
+"0.63"
+],
+[
+"min",
+"6.10",
+"7.13",
+"6.84",
+"1.03",
+"0.74"
+],
+[
+"max",
+"6.10",
+"9.45",
+"9.68",
+"3.35",
+"3.58"
+]
+]
+}

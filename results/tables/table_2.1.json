@@ -1,0 +1,21 @@
+{
+"number": "2.1",
+"title": "Development set and hold-out",
+"columns": [
+"group",
+"development",
+"hold-out"
+],
+"rows": [
+[
+"control",
+"14,915",
+"6,391"
+],
+[
+"e-mailed",
+"29,885",
+"12,809"
+]
+]
+}

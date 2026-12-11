@@ -1,0 +1,30 @@
+{
+"number": "2.3",
+"title": "Average effect of the e-mail, development set",
+"columns": [
+"outcome",
+"average effect",
+"95 % low",
+"95 % high"
+],
+"rows": [
+[
+"visit",
+"0.0608",
+"0.0543",
+"0.0673"
+],
+[
+"conversion",
+"0.0054",
+"0.0038",
+"0.0071"
+],
+[
+"spend",
+"0.6170",
+"0.3561",
+"0.8780"
+]
+]
+}

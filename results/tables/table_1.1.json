@@ -1,0 +1,97 @@
+{
+"number": "1.1",
+"title": "Data dictionary",
+"columns": [
+"column",
+"type",
+"role",
+"unique values",
+"meaning"
+],
+"rows": [
+[
+"recency",
+"int64",
+"feature",
+"12",
+"months since last purchase (1 to 12)"
+],
+[
+"history_segment",
+"str",
+"feature",
+"7",
+"band of the amount spent in the past year"
+],
+[
+"history",
+"float64",
+"feature",
+"34,833",
+"amount spent in the past year, USD"
+],
+[
+"mens",
+"int64",
+"feature",
+"2",
+"1 if the customer bought men's merchandise in the past year"
+],
+[
+"womens",
+"int64",
+"feature",
+"2",
+"1 if the customer bought women's merchandise in the past year"
+],
+[
+"zip_code",
+"str",
+"feature",
+"3",
+"type of area: urban, suburban, rural"
+],
+[
+"newbie",
+"int64",
+"feature",
+"2",
+"1 if the customer is new in the past twelve months"
+],
+[
+"channel",
+"str",
+"feature",
+"3",
+"channels used to purchase in the past year: phone, web, multichannel"
+],
+[
+"segment",
+"str",
+"experiment arm",
+"3",
+"e-mail received: Mens E-Mail, Womens E-Mail or No E-Mail (randomised)"
+],
+[
+"visit",
+"int64",
+"outcome",
+"2",
+"1 if the customer visited the website in the two weeks after the e-mail"
+],
+[
+"conversion",
+"int64",
+"outcome",
+"2",
+"1 if the customer bought in the two weeks after the e-mail"
+],
+[
+"spend",
+"float64",
+"outcome",
+"429",
+"amount spent in the two weeks after the e-mail, USD"
+]
+]
+}

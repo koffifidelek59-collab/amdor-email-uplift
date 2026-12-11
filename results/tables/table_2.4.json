@@ -1,0 +1,24 @@
+{
+"number": "2.4",
+"title": "Spend of the buyers only (USD)",
+"columns": [
+"buyers",
+"count",
+"mean",
+"median"
+],
+"rows": [
+[
+"control",
+"78",
+"113.75",
+"77.75"
+],
+[
+"e-mailed",
+"318",
+"113.89",
+"67.05"
+]
+]
+}

@@ -1,0 +1,66 @@
+{
+"number": "3.3",
+"title": "Coefficients of the two logistic models (scaled inputs)",
+"columns": [
+"input",
+"e-mailed model",
+"control model",
+"difference"
+],
+"rows": [
+[
+"zip_code_Urban",
+"-0.324",
+"-0.511",
+"0.187"
+],
+[
+"channel_Phone",
+"-0.063",
+"-0.227",
+"0.164"
+],
+[
+"zip_code_Suburban",
+"-0.323",
+"-0.478",
+"0.154"
+],
+[
+"newbie",
+"-0.235",
+"-0.337",
+"0.102"
+],
+[
+"womens",
+"0.399",
+"0.309",
+"0.091"
+],
+[
+"history",
+"0.099",
+"0.152",
+"-0.053"
+],
+[
+"recency",
+"-0.162",
+"-0.212",
+"0.050"
+],
+[
+"channel_Web",
+"0.190",
+"0.150",
+"0.040"
+],
+[
+"mens",
+"0.292",
+"0.324",
+"-0.032"
+]
+]
+}
