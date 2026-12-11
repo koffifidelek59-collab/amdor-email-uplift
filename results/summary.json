@@ -1,0 +1,879 @@
+{
+ "n_customers": 64000,
+ "n_duplicates": 6562,
+ "max_abs_smd": 0.01532062835726887,
+ "arm_chi2_p": 0.9036929575604196,
+ "n_balance_p05": 0,
+ "n_balance": 18,
+ "ks": {
+  "history": [
+   0.005524410797607904,
+   0.7763597132392382
+  ],
+  "recency": [
+   0.005384174847752998,
+   0.8023361825971645
+  ]
+ },
+ "n_dev": 44800,
+ "n_hold": 19200,
+ "dev_visit_control": 0.1062018102581294,
+ "dev_visit_treated": 0.16704032123138698,
+ "dev_ate_visit": [
+  0.060838510973257584,
+  0.054331955598677165,
+  0.067345066347838
+ ],
+ "dev_ate_conv": [
+  0.005411155097782084,
+  0.0037700438165691533,
+  0.007052266378995014
+ ],
+ "dev_ate_spend": [
+  0.6170293343165788,
+  0.3560529379976839,
+  0.8780057306354737
+ ],
+ "rr_visit": 1.572857570180642,
+ "buyers_spend": {
+  "control": {
+   "count": 78,
+   "mean": 113.752,
+   "median": 77.755
+  },
+  "e-mailed": {
+   "count": 318,
+   "mean": 113.893,
+   "median": 67.045
+  }
+ },
+ "buyers_mw_p": 0.7657562758431455,
+ "segment_table": [
+  {
+   "feature": "purchase_mix",
+   "level": "both",
+   "customers": 4506,
+   "visit control": 0.19165,
+   "visit e-mailed": 0.28374,
+   "uplift": 0.09209,
+   "95 % low": 0.06632,
+   "95 % high": 0.11786
+  },
+  {
+   "feature": "purchase_mix",
+   "level": "men's only",
+   "customers": 20185,
+   "visit control": 0.09817,
+   "visit e-mailed": 0.14023,
+   "uplift": 0.04206,
+   "95 % low": 0.03285,
+   "95 % high": 0.05127
+  },
+  {
+   "feature": "purchase_mix",
+   "level": "women's only",
+   "customers": 20109,
+   "visit control": 0.09567,
+   "visit e-mailed": 0.16737,
+   "uplift": 0.07171,
+   "95 % low": 0.06224,
+   "95 % high": 0.08117
+  },
+  {
+   "feature": "history_segment",
+   "level": "$0 to $100",
+   "customers": 16106,
+   "visit control": 0.08428,
+   "visit e-mailed": 0.14484,
+   "uplift": 0.06056,
+   "95 % low": 0.05058,
+   "95 % high": 0.07054
+  },
+  {
+   "feature": "history_segment",
+   "level": "$100 to $200",
+   "customers": 9955,
+   "visit control": 0.09313,
+   "visit e-mailed": 0.14538,
+   "uplift": 0.05225,
+   "95 % low": 0.03927,
+   "95 % high": 0.06523
+  },
+  {
+   "feature": "history_segment",
+   "level": "$200 to $350",
+   "customers": 8509,
+   "visit control": 0.12388,
+   "visit e-mailed": 0.18658,
+   "uplift": 0.0627,
+   "95 % low": 0.04685,
+   "95 % high": 0.07854
+  },
+  {
+   "feature": "history_segment",
+   "level": "$350 to $500",
+   "customers": 4548,
+   "visit control": 0.14682,
+   "visit e-mailed": 0.20782,
+   "uplift": 0.061,
+   "95 % low": 0.03794,
+   "95 % high": 0.08406
+  },
+  {
+   "feature": "history_segment",
+   "level": "$500 to $750",
+   "customers": 3497,
+   "visit control": 0.11555,
+   "visit e-mailed": 0.19395,
+   "uplift": 0.0784,
+   "95 % low": 0.05395,
+   "95 % high": 0.10284
+  },
+  {
+   "feature": "history_segment",
+   "level": "$750 to $1,000",
+   "customers": 1259,
+   "visit control": 0.15704,
+   "visit e-mailed": 0.2155,
+   "uplift": 0.05845,
+   "95 % low": 0.01413,
+   "95 % high": 0.10277
+  },
+  {
+   "feature": "history_segment",
+   "level": "$1,000 +",
+   "customers": 926,
+   "visit control": 0.1723,
+   "visit e-mailed": 0.23175,
+   "uplift": 0.05945,
+   "95 % low": 0.00519,
+   "95 % high": 0.11371
+  },
+  {
+   "feature": "recency_band",
+   "level": "1-3 months",
+   "customers": 15739,
+   "visit control": 0.13429,
+   "visit e-mailed": 0.20106,
+   "uplift": 0.06677,
+   "95 % low": 0.05476,
+   "95 % high": 0.07878
+  },
+  {
+   "feature": "recency_band",
+   "level": "4-6 months",
+   "customers": 9878,
+   "visit control": 0.10606,
+   "visit e-mailed": 0.16358,
+   "uplift": 0.05751,
+   "95 % low": 0.04372,
+   "95 % high": 0.07131
+  },
+  {
+   "feature": "recency_band",
+   "level": "7-9 months",
+   "customers": 9766,
+   "visit control": 0.08402,
+   "visit e-mailed": 0.14442,
+   "uplift": 0.0604,
+   "95 % low": 0.04763,
+   "95 % high": 0.07318
+  },
+  {
+   "feature": "recency_band",
+   "level": "10-12 months",
+   "customers": 9417,
+   "visit control": 0.08264,
+   "visit e-mailed": 0.13715,
+   "uplift": 0.05451,
+   "95 % low": 0.04164,
+   "95 % high": 0.06739
+  },
+  {
+   "feature": "newbie",
+   "level": "0",
+   "customers": 22286,
+   "visit control": 0.1297,
+   "visit e-mailed": 0.19185,
+   "uplift": 0.06215,
+   "95 % low": 0.05222,
+   "95 % high": 0.07208
+  },
+  {
+   "feature": "newbie",
+   "level": "1",
+   "customers": 22514,
+   "visit control": 0.0831,
+   "visit e-mailed": 0.1424,
+   "uplift": 0.0593,
+   "95 % low": 0.05092,
+   "95 % high": 0.06768
+  },
+  {
+   "feature": "channel",
+   "level": "Multichannel",
+   "customers": 5490,
+   "visit control": 0.13524,
+   "visit e-mailed": 0.18959,
+   "uplift": 0.05435,
+   "95 % low": 0.03416,
+   "95 % high": 0.07455
+  },
+  {
+   "feature": "channel",
+   "level": "Phone",
+   "customers": 19584,
+   "visit control": 0.08542,
+   "visit e-mailed": 0.14637,
+   "uplift": 0.06095,
+   "95 % low": 0.05185,
+   "95 % high": 0.07005
+  },
+  {
+   "feature": "channel",
+   "level": "Web",
+   "customers": 19726,
+   "visit control": 0.11878,
+   "visit e-mailed": 0.18128,
+   "uplift": 0.0625,
+   "95 % low": 0.05227,
+   "95 % high": 0.07272
+  },
+  {
+   "feature": "zip_code",
+   "level": "Rural",
+   "customers": 6726,
+   "visit control": 0.1522,
+   "visit e-mailed": 0.20641,
+   "uplift": 0.05421,
+   "95 % low": 0.03512,
+   "95 % high": 0.07329
+  },
+  {
+   "feature": "zip_code",
+   "level": "Suburban",
+   "customers": 20154,
+   "visit control": 0.09903,
+   "visit e-mailed": 0.15959,
+   "uplift": 0.06056,
+   "95 % low": 0.05112,
+   "95 % high": 0.07
+  },
+  {
+   "feature": "zip_code",
+   "level": "Urban",
+   "customers": 17920,
+   "visit control": 0.09734,
+   "visit e-mailed": 0.16049,
+   "uplift": 0.06315,
+   "95 % low": 0.05315,
+   "95 % high": 0.07315
+  }
+ ],
+ "holm_p": [
+  0.0017,
+  6e-05,
+  1.0,
+  1.0,
+  1.0,
+  0.68916
+ ],
+ "interactions": [
+  {
+   "interaction": "e-mail x purchase_mix = men's only",
+   "change of uplift (pts)": -5.38923,
+   "robust SE (pts)": 1.46921,
+   "p-value": 0.00024
+  },
+  {
+   "interaction": "e-mail x purchase_mix = women's only",
+   "change of uplift (pts)": -2.3569,
+   "robust SE (pts)": 1.47235,
+   "p-value": 0.10943
+  },
+  {
+   "interaction": "e-mail x channel = Phone",
+   "change of uplift (pts)": 1.21518,
+   "robust SE (pts)": 1.2209,
+   "p-value": 0.31958
+  },
+  {
+   "interaction": "e-mail x channel = Web",
+   "change of uplift (pts)": 1.26758,
+   "robust SE (pts)": 1.24125,
+   "p-value": 0.30715
+  },
+  {
+   "interaction": "e-mail x zip_code = Suburban",
+   "change of uplift (pts)": 0.42439,
+   "robust SE (pts)": 1.0742,
+   "p-value": 0.69278
+  },
+  {
+   "interaction": "e-mail x zip_code = Urban",
+   "change of uplift (pts)": 0.71349,
+   "robust SE (pts)": 1.08739,
+   "p-value": 0.51173
+  },
+  {
+   "interaction": "e-mail x newbie",
+   "change of uplift (pts)": -0.34294,
+   "robust SE (pts)": 0.65785,
+   "p-value": 0.60216
+  },
+  {
+   "interaction": "e-mail x recency",
+   "change of uplift (pts)": -0.07554,
+   "robust SE (pts)": 0.09622,
+   "p-value": 0.43239
+  },
+  {
+   "interaction": "e-mail x history_100",
+   "change of uplift (pts)": -0.03436,
+   "robust SE (pts)": 0.16603,
+   "p-value": 0.83606
+  }
+ ],
+ "wald_all": [
+  30.505608088817883,
+  0.00035973272700008977
+ ],
+ "wald_other": [
+  2.7889267809513054,
+  0.9038176324403325
+ ],
+ "lrt": [
+  36.085169473837595,
+  9,
+  3.829035718913662e-05
+ ],
+ "email_by_mix": [
+  {
+   "purchase mix": "both",
+   "e-mail": "men's e-mail",
+   "e-mailed": 1548,
+   "control": 1461,
+   "uplift": 0.12166,
+   "95 % low": 0.09097,
+   "95 % high": 0.15235
+  },
+  {
+   "purchase mix": "both",
+   "e-mail": "women's e-mail",
+   "e-mailed": 1497,
+   "control": 1461,
+   "uplift": 0.06152,
+   "95 % low": 0.03164,
+   "95 % high": 0.09141
+  },
+  {
+   "purchase mix": "men's only",
+   "e-mail": "men's e-mail",
+   "e-mailed": 6682,
+   "control": 6764,
+   "uplift": 0.07109,
+   "95 % low": 0.05964,
+   "95 % high": 0.08255
+  },
+  {
+   "purchase mix": "men's only",
+   "e-mail": "women's e-mail",
+   "e-mailed": 6739,
+   "control": 6764,
+   "uplift": 0.01327,
+   "95 % low": 0.00294,
+   "95 % high": 0.02361
+  },
+  {
+   "purchase mix": "women's only",
+   "e-mail": "men's e-mail",
+   "e-mailed": 6677,
+   "control": 6690,
+   "uplift": 0.06833,
+   "95 % low": 0.05699,
+   "95 % high": 0.07967
+  },
+  {
+   "purchase mix": "women's only",
+   "e-mail": "women's e-mail",
+   "e-mailed": 6742,
+   "control": 6690,
+   "uplift": 0.07506,
+   "95 % low": 0.06364,
+   "95 % high": 0.08647
+  }
+ ],
+ "mens_minus_womens": [
+  [
+   "both",
+   0.06013448084800088,
+   0.0282008399946313,
+   0.09206812170137046
+  ],
+  [
+   "men's only",
+   0.05781983379168705,
+   0.04610218292816595,
+   0.06953748465520815
+  ],
+  [
+   "women's only",
+   -0.006725047845966309,
+   -0.019357093937702807,
+   0.005906998245770189
+  ]
+ ],
+ "n_list": 19200,
+ "cost_list": 1920.0,
+ "cost_per_extra_visit": 1.6436957183905503,
+ "random30_visits": 1168.0994106865455,
+ "random30_spend": 11846.963218878313,
+ "rule": {
+  "both": 0.09209,
+  "women's only": 0.07171,
+  "men's only": 0.04206
+ },
+ "dev_pred_mean": 0.059965501727173166,
+ "dev_pred_neg_n": 18,
+ "dev_pred_p05": 0.03375016045152861,
+ "dev_pred_p95": 0.09513338928116025,
+ "hold_ate_visit": [
+  0.060983344486002164,
+  0.05104618499536821,
+  0.07092050397663612
+ ],
+ "deciles": [
+  {
+   "decile": 1,
+   "customers": 1920,
+   "e-mailed": 1252,
+   "control": 668,
+   "visit e-mailed": 0.26038,
+   "visit control": 0.14671,
+   "real uplift": 0.11368,
+   "95 % low": 0.07745,
+   "95 % high": 0.1499,
+   "mean predicted uplift": 0.09465
+  },
+  {
+   "decile": 2,
+   "customers": 1920,
+   "e-mailed": 1270,
+   "control": 650,
+   "visit e-mailed": 0.22047,
+   "visit control": 0.15231,
+   "real uplift": 0.06816,
+   "95 % low": 0.03233,
+   "95 % high": 0.104,
+   "mean predicted uplift": 0.08021
+  },
+  {
+   "decile": 3,
+   "customers": 1920,
+   "e-mailed": 1287,
+   "control": 633,
+   "visit e-mailed": 0.18026,
+   "visit control": 0.10742,
+   "real uplift": 0.07284,
+   "95 % low": 0.04084,
+   "95 % high": 0.10484,
+   "mean predicted uplift": 0.07584
+  },
+  {
+   "decile": 4,
+   "customers": 1920,
+   "e-mailed": 1300,
+   "control": 620,
+   "visit e-mailed": 0.17077,
+   "visit control": 0.09032,
+   "real uplift": 0.08045,
+   "95 % low": 0.04997,
+   "95 % high": 0.11092,
+   "mean predicted uplift": 0.07134
+  },
+  {
+   "decile": 5,
+   "customers": 1920,
+   "e-mailed": 1299,
+   "control": 621,
+   "visit e-mailed": 0.15166,
+   "visit control": 0.06924,
+   "real uplift": 0.08241,
+   "95 % low": 0.05448,
+   "95 % high": 0.11034,
+   "mean predicted uplift": 0.06456
+  },
+  {
+   "decile": 6,
+   "customers": 1920,
+   "e-mailed": 1274,
+   "control": 646,
+   "visit e-mailed": 0.13658,
+   "visit control": 0.08204,
+   "real uplift": 0.05453,
+   "95 % low": 0.02617,
+   "95 % high": 0.0829,
+   "mean predicted uplift": 0.05241
+  },
+  {
+   "decile": 7,
+   "customers": 1920,
+   "e-mailed": 1259,
+   "control": 661,
+   "visit e-mailed": 0.13264,
+   "visit control": 0.08623,
+   "real uplift": 0.04641,
+   "95 % low": 0.01795,
+   "95 % high": 0.07487,
+   "mean predicted uplift": 0.04578
+  },
+  {
+   "decile": 8,
+   "customers": 1920,
+   "e-mailed": 1271,
+   "control": 649,
+   "visit e-mailed": 0.12903,
+   "visit control": 0.08012,
+   "real uplift": 0.04891,
+   "95 % low": 0.02104,
+   "95 % high": 0.07678,
+   "mean predicted uplift": 0.04335
+  },
+  {
+   "decile": 9,
+   "customers": 1920,
+   "e-mailed": 1292,
+   "control": 628,
+   "visit e-mailed": 0.12307,
+   "visit control": 0.1258,
+   "real uplift": -0.00273,
+   "95 % low": -0.03427,
+   "95 % high": 0.02881,
+   "mean predicted uplift": 0.04077
+  },
+  {
+   "decile": 10,
+   "customers": 1920,
+   "e-mailed": 1305,
+   "control": 615,
+   "visit e-mailed": 0.16782,
+   "visit control": 0.1187,
+   "real uplift": 0.04912,
+   "95 % low": 0.01647,
+   "95 % high": 0.08176,
+   "mean predicted uplift": 0.03216
+  }
+ ],
+ "calibration_slope": 1.2244038447673382,
+ "calibration_intercept": -0.011412194632411369,
+ "qini_total": 781.1356595212017,
+ "qini_coef": {
+  "Two-model logistic": 83.12868705681525,
+  "Segment rule": 81.61793287333685,
+  "Random order": -12.873213047026837
+ },
+ "qini_table": [
+  {
+   "share targeted": "0%",
+   "Two-model logistic": 0.0,
+   "Segment rule": 0.0,
+   "Random order": 0.0,
+   "Random line": 0.0
+  },
+  {
+   "share targeted": "5%",
+   "Two-model logistic": 94.71,
+   "Segment rule": 101.74,
+   "Random order": 66.18,
+   "Random line": 39.06
+  },
+  {
+   "share targeted": "10%",
+   "Two-model logistic": 142.32,
+   "Segment rule": 154.71,
+   "Random order": 83.17,
+   "Random line": 78.11
+  },
+  {
+   "share targeted": "15%",
+   "Two-model logistic": 193.31,
+   "Segment rule": 211.36,
+   "Random order": 114.46,
+   "Random line": 117.17
+  },
+  {
+   "share targeted": "20%",
+   "Two-model logistic": 229.04,
+   "Segment rule": 248.37,
+   "Random order": 155.74,
+   "Random line": 156.23
+  },
+  {
+   "share targeted": "25%",
+   "Two-model logistic": 266.63,
+   "Segment rule": 274.83,
+   "Random order": 169.93,
+   "Random line": 195.28
+  },
+  {
+   "share targeted": "30%",
+   "Two-model logistic": 320.63,
+   "Segment rule": 313.9,
+   "Random order": 217.6,
+   "Random line": 234.34
+  },
+  {
+   "share targeted": "35%",
+   "Two-model logistic": 374.14,
+   "Segment rule": 362.12,
+   "Random order": 242.29,
+   "Random line": 273.4
+  },
+  {
+   "share targeted": "40%",
+   "Two-model logistic": 422.12,
+   "Segment rule": 411.58,
+   "Random order": 271.29,
+   "Random line": 312.45
+  },
+  {
+   "share targeted": "45%",
+   "Two-model logistic": 461.18,
+   "Segment rule": 463.69,
+   "Random order": 294.4,
+   "Random line": 351.51
+  },
+  {
+   "share targeted": "50%",
+   "Two-model logistic": 526.26,
+   "Segment rule": 527.02,
+   "Random order": 359.66,
+   "Random line": 390.57
+  },
+  {
+   "share targeted": "55%",
+   "Two-model logistic": 576.35,
+   "Segment rule": 578.7,
+   "Random order": 389.13,
+   "Random line": 429.62
+  },
+  {
+   "share targeted": "60%",
+   "Two-model logistic": 596.35,
+   "Segment rule": 596.36,
+   "Random order": 440.64,
+   "Random line": 468.68
+  },
+  {
+   "share targeted": "65%",
+   "Two-model logistic": 631.16,
+   "Segment rule": 603.0,
+   "Random order": 510.46,
+   "Random line": 507.74
+  },
+  {
+   "share targeted": "70%",
+   "Two-model logistic": 656.01,
+   "Segment rule": 639.33,
+   "Random order": 545.11,
+   "Random line": 546.79
+  },
+  {
+   "share targeted": "75%",
+   "Two-model logistic": 684.38,
+   "Segment rule": 672.68,
+   "Random order": 593.08,
+   "Random line": 585.85
+  },
+  {
+   "share targeted": "80%",
+   "Two-model logistic": 718.58,
+   "Segment rule": 683.87,
+   "Random order": 624.42,
+   "Random line": 624.91
+  },
+  {
+   "share targeted": "85%",
+   "Two-model logistic": 725.72,
+   "Segment rule": 714.56,
+   "Random order": 667.85,
+   "Random line": 663.97
+  },
+  {
+   "share targeted": "90%",
+   "Two-model logistic": 716.03,
+   "Segment rule": 737.63,
+   "Random order": 704.75,
+   "Random line": 703.02
+  },
+  {
+   "share targeted": "95%",
+   "Two-model logistic": 753.42,
+   "Segment rule": 772.91,
+   "Random order": 734.91,
+   "Random line": 742.08
+  },
+  {
+   "share targeted": "100%",
+   "Two-model logistic": 781.14,
+   "Segment rule": 781.14,
+   "Random order": 781.14,
+   "Random line": 781.14
+  }
+ ],
+ "qini30_band": [
+  239.67907699730893,
+  400.37770743014573
+ ],
+ "sklift_qini_auc": 0.051756208431632984,
+ "sklift_uplift30": 0.08417747009665391,
+ "top30_model": [
+  0.08417747009665391,
+  0.4907834394758752
+ ],
+ "top30_rule": [
+  0.0824321531891445,
+  0.7627688903430223
+ ],
+ "top30_random": [
+  0.060983344486002164,
+  0.5495531018367561
+ ],
+ "top30_model_ci": [
+  0.06300329046309545,
+  0.10380858549357644
+ ],
+ "top30_gain": 0.023194125610651747,
+ "top30_gain_ci": [
+  0.0071791491105395325,
+  0.038548250501749065
+ ],
+ "top30_spend_gain_ci": [
+  -0.7701606695186124,
+  0.7021390870144673
+ ],
+ "p_gain_le0": 0.003,
+ "rep_gain_mean": 0.020429535577891997,
+ "rep_gain_sd": 0.006244466159106017,
+ "rep_gain_min": 0.010317708993916666,
+ "rep_gain_max": 0.03348514583870349,
+ "rep_gain_pos": 20,
+ "rep_rule_gain_mean": 0.022529339342256153,
+ "rep_model_beats_rule": 8,
+ "breakeven_model": 0.20375585636465954,
+ "breakeven_random": 0.18196603688664986,
+ "breakeven_random_safe": 0.75,
+ "breakeven_model_safe": NaN,
+ "report_words": 247,
+ "cv_learners": [
+  {
+   "design": "S",
+   "base": "lightgbm",
+   "qini_mean": 0.02732,
+   "qini_sd": 0.01002,
+   "uplift30_mean": 0.07801,
+   "uplift30_sd": 0.00905
+  },
+  {
+   "design": "S",
+   "base": "logistic",
+   "qini_mean": 0.03323,
+   "qini_sd": 0.01155,
+   "uplift30_mean": 0.08125,
+   "uplift30_sd": 0.00656
+  },
+  {
+   "design": "T",
+   "base": "lightgbm",
+   "qini_mean": 0.00709,
+   "qini_sd": 0.01239,
+   "uplift30_mean": 0.06206,
+   "uplift30_sd": 0.00774
+  },
+  {
+   "design": "T",
+   "base": "logistic",
+   "qini_mean": 0.03242,
+   "qini_sd": 0.01229,
+   "uplift30_mean": 0.0804,
+   "uplift30_sd": 0.01211
+  },
+  {
+   "design": "X",
+   "base": "lightgbm",
+   "qini_mean": 0.00758,
+   "qini_sd": 0.00945,
+   "uplift30_mean": 0.06519,
+   "uplift30_sd": 0.006
+  },
+  {
+   "design": "X",
+   "base": "logistic",
+   "qini_mean": 0.03372,
+   "qini_sd": 0.01045,
+   "uplift30_mean": 0.08071,
+   "uplift30_sd": 0.01236
+  }
+ ],
+ "tuning": [
+  {
+   "model": "T logistic",
+   "setting": "C=0.01",
+   "qini_mean": 0.03177,
+   "qini_sd": 0.01003,
+   "uplift30_mean": 0.07953
+  },
+  {
+   "model": "T logistic",
+   "setting": "C=0.1",
+   "qini_mean": 0.03233,
+   "qini_sd": 0.01179,
+   "uplift30_mean": 0.08084
+  },
+  {
+   "model": "T logistic",
+   "setting": "C=1.0",
+   "qini_mean": 0.03242,
+   "qini_sd": 0.01229,
+   "uplift30_mean": 0.0804
+  },
+  {
+   "model": "T logistic",
+   "setting": "C=10.0",
+   "qini_mean": 0.03242,
+   "qini_sd": 0.01237,
+   "uplift30_mean": 0.08018
+  },
+  {
+   "model": "T lightgbm",
+   "setting": "trees=100, lr=0.05, leaves=7, min_leaf=400",
+   "qini_mean": 0.02047,
+   "qini_sd": 0.0115,
+   "uplift30_mean": 0.07352
+  },
+  {
+   "model": "T lightgbm",
+   "setting": "trees=200, lr=0.05, leaves=15, min_leaf=200",
+   "qini_mean": 0.00709,
+   "qini_sd": 0.01239,
+   "uplift30_mean": 0.06206
+  },
+  {
+   "model": "T lightgbm",
+   "setting": "trees=400, lr=0.03, leaves=31, min_leaf=100",
+   "qini_mean": 0.00614,
+   "qini_sd": 0.01932,
+   "uplift30_mean": 0.06312
+  }
+ ],
+ "rule_cv": [
+  0.04079854235481574,
+  0.01269040913207264,
+  0.08745310131722668
+ ],
+ "cv_best": [
+  "X",
+  "logistic"
+ ],
+ "send_cutoff": 0.07451688283188138
+}
